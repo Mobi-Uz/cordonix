@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cordonix"
+version = "0.1.0"
+description = "Zero-dependency defensive resilience, circuit breaker, and bulkhead isolation engine for Python 3.12."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [
+    {name = "Cordonix Contributors"}
+]
+keywords = [
+    "resilience",
+    "circuit-breaker",
+    "bulkhead",
+    "rate-limiting",
+    "fault-tolerance",
+    "defensive-programming"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Networking"
+]
+
+[project.urls]
+Homepage = "https://github.com/mobiuz/cordonix"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cordonix*"]
